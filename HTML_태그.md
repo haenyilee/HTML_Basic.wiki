@@ -49,6 +49,12 @@
   - ```<input type="date">``` : 달력
   - ```<input type="submit">```
   - ```<input type="button">```
+```
+<!-- name이 같으면 같은 그룹에 묶여서 중복체크 불가해짐 -->
+성별:<input type=radio name=sex>남자<input type=radio name=sex>여자<br>
+취미:<input type="checkbox">등산<input type="checkbox">개발
+```
+
 
 - ```<select>``` : 콤보박스
 - ```<textarea>``` : 여러줄 문자열 입력
