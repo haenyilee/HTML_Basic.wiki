@@ -33,7 +33,7 @@
   <body>
     <h1>게시판</h1>
     <ul>
-      <c:forEach items="lsit">
+      <c:forEach items="list">
         <li> 번호 - 제목 - 이름 - 작성일 - 조회수 </li>
       </c:forEach>
     </ul>
