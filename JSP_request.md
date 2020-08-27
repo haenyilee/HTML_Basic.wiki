@@ -1,6 +1,7 @@
 ## 톰캣의 두 가지 기능
 1. 웹서버 : 사용자의 요청을 받는 기능
 2. 컨테이너 : 번역해주는 기능 
+- request : map형식(key,값)으로 찾아서 보내줌 
 
 #### 예시(1)
 1. 사용자 : URL localhost/main/main.jsp 요청
@@ -15,9 +16,9 @@
 #### 예시(2)
 1. 사용자 : main.jsp?page=1을 요청
 2. 톰캣 
-  - main.jsp파일에서 page가 1인 애들을 묶음 : ```request.setAttribute("page",1)```
-  - 묶은 애들을 보내줌 : ```request.getParameter("page")```
-    - request : map형식(key,값)으로 찾아서 보내줌 
+    - main.jsp파일에서 page가 1인 애들을 묶음 : ```request.setAttribute("page",1)```
+    - 묶은 애들을 보내줌 : ```request.getParameter("page")```
+
 
 ## JSP
 - 자바와 HTML을 동시에 작성할 수 있게 함
@@ -29,5 +30,13 @@
 1. <a href=""> : 1~2개씩만 전송
   - get방식 : URL 뒤에 보이게
 2. <form action=""> : 한번에 전송
+  - get방식 : URL 뒤에 보이게
   - post방식 : URL 뒤에 안보이게
 
+
+- form태그 액션 수행하는 버튼들(데이터 전송하는 버튼들)
+1. <input type=submit>
+2. <button>
+3. <input type=image>
+
+- 파라미터 읽기
