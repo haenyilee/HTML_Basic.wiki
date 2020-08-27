@@ -27,16 +27,16 @@
 - 클래스가 아닌 메소드에 작성하고 있음을 주의해야함
 
 - 전송방법
-1. <a href=""> : 1~2개씩만 전송
+1. ```<a href="">``` : 1~2개씩만 전송
   - get방식 : URL 뒤에 보이게
-2. <form action=""> : 한번에 전송
+2. ```<form action="">``` : 한번에 전송
   - get방식 : URL 뒤에 보이게
   - post방식 : URL 뒤에 안보이게
 
 
 - form태그 액션 수행하는 버튼들(데이터 전송하는 버튼들)
-1. <input type=submit>
-2. <button>
-3. <input type=image>
+1. ```<input type=submit>```
+2. ```<button>```
+3. ```<input type=image>```
 
 - 파라미터 읽기
