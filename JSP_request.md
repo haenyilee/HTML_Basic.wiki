@@ -14,9 +14,9 @@
 
 #### 예시(2)
 1. 사용자 : main.jsp?page=1을 요청
-2. 톰캣 : main.jsp파일에서 
-page가 1인 애들을 묶음 : ```request.setAttribute("page",1)```
-묶은 애들을 보내줌 : ```request.getParameter("page")```
+2. 톰캣 
+  - main.jsp파일에서 page가 1인 애들을 묶음 : ```request.setAttribute("page",1)```
+  - 묶은 애들을 보내줌 : ```request.getParameter("page")```
     - request : map형식(key,값)으로 찾아서 보내줌 
 
 ## JSP
